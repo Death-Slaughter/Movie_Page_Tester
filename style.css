@@ -1,0 +1,99 @@
+body {
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23d5ab, #23a6d5);
+    background-size: 400% 400%;
+    animation: splash 5s ease-in-out infinite;
+    text-align: center;
+    position: relative;
+}
+
+h1 {
+    font-size: 40px;
+    animation: popup 10s ease-in-out infinite;
+}
+
+@keyframes splash {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 50% 100%;
+    }
+
+    100% {
+        background-position: 100% 50%;
+    }
+}
+
+@keyframes popup {
+
+    0%,
+    100% {
+        font-size: 32px;
+        transform: translateX(30px);
+    }
+
+    50% {
+        font-size: 40px;
+        transform: translateX(-30px);
+    }
+}
+
+.movie-poster {
+    width: 200px;
+    height: 200px;
+    border: 1.5px dotted black;
+    padding: 5px;
+}
+
+.card-container {
+    background-color: white;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px 15px;
+}
+
+.card {
+    background-color: bisque;
+    padding: 10px;
+    border: 1px solid #ccc;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.card:hover {
+    background-color: lightcoral;
+    transform: translateY(10px) scale(1.05);
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 8px lightskyblue;
+}
+
+button:hover {
+    opacity: 50%;
+    transform: scale(1.05);
+}
+
+form {
+    width: auto;
+    background-color: bisque;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px ridge #ccc;
+    position: absolute;
+    left: 100px;
+    bottom: 100px;
+    right: 100px;
+}
+
+.RAWbutton {
+    position: relative;
+    right: 20%;
+    bottom: 50px;
+}
+
+#page-2{
+    display: none;
+}
+
+#Feedback-Form{
+    display: none;
+}

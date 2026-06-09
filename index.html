@@ -1,0 +1,141 @@
+<!--HTML: Hyper text Markup Language-->
+
+<!--"<>"=> Angular Brackets-->
+
+<!Doctype html>
+<html>
+
+<head>
+    <title>My Website</title>
+    <meta charset="UTF-8">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header> <!--Sementing Tag-->
+        <h1 class="my-movie" onclick="switchscreen()">My Movie</h1>
+    </header>
+    <section id="page-1">
+        <!--Heading tags-->
+        <h1>Welcome to The World of Movies</h1>
+        <h3>Movie Title</h3>
+        <ul type="circle"> <!--Unordered List-->
+            <li>Black Phone</li>
+            <li>RRR</li>
+            <li>Devra</li>
+        </ul>
+        <ol type="A"> <!--Ordered List-->
+            <li>Dhurandhar</li>
+            <li>RAW</li>
+        </ol>
+        <h4>1.RAW 2.RRR 3.Black Phone 4.Devra 5.Dhurandhar</h4>
+        <h5>Reviews</h5>
+        <h6>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sequi veniam perferendis nisi sit odit vel neque,
+            consequuntur consectetur nemo provident aliquid animi est vitae delectus! Mollitia quod vero voluptatum non
+            corrupti esse eum praesentium corporis veniam nemo! Commodi laudantium quae quasi ratione consequuntur
+            libero.
+            Commodi vel et quae nemo aperiam?
+        </h6>
+    </section>
+    <hr>
+    <!-- Section Tags -->
+    <section id="page-2">
+        <div class="card-container">
+            <div class="card">
+                <!-- Content Tags -->
+                <h2>Movie: RAW</h2>
+                <img class="movie-poster"
+                    src="https://static.moviecrow.com/marquee/vijays-beast-titled-raw-in-hindi-new-posters-out/195065_thumb_665.jpg">
+                <p>Cast: Vijay Thalapathy </p> <!--16px font size by default-->
+                <p>Director: AR Murugadoss</p>
+                <p>Producer: Sun Pictures</p>
+                <p>Release Date: 11th Jan 2024</p>
+                <p>Genre: Action, Thriller</p>
+            </div>
+            <div class="card">
+                <h2>Movie: RRR</h2>
+                <img class="movie-poster" src="https://wallpapercave.com/wp/wp10944767.jpg">
+                <p>Cast: Ram Charan, Jr NTR </p>
+                <p>Director: SS Rajamouli</p>
+                <p>Producer: DVV Entertainment</p>
+                <p>Release Date: 25th March 2022</p>
+                <p>Genre: Action, Drama</p>
+            </div>
+            <div class="card">
+                <h2>Movie: Black Phone</h2>
+                <img class="movie-poster" src="https://upload.wikimedia.org/wikipedia/en/7/7f/The_Black_Phone.jpg">
+                <p>Cast: Ethan Hawke </p>
+                <p>Director: Scott Derrickson</p>
+                <p>Producer: Blumhouse Productions</p>
+                <p>Release Date: 24th June 2022</p>
+                <p>Genre: Horror, Thriller</p>
+            </div>
+            <div class="card">
+                <h2>Movie: Devra</h2>
+                <img class="movie-poster" src="https://wallpapercave.com/wp/wp12694295.jpg">
+                <p>Cast: Sidharth Malhotra </p>
+                <p>Director: Ashish R Mohan</p>
+                <p>Producer: Dharma Productions</p>
+                <p>Release Date: 5th Jan 2024</p>
+                <p>Genre: Action, Thriller</p>
+            </div>
+        </div>
+    </section>
+    <br>
+    <hr>
+    <br>
+    <section>
+        <div class="link-container">
+            <button class="RAWbutton">Link: <a href="https://www.youtube.com/watch?v=0q7bKjLa0Nc/"
+                    target="_blank">RAW</a></button>
+            <span>Link: <a href="https://www.youtube.com/watch?v=GY4BgdUSpbE" target="_blank">RRR</a></span>
+            <span>Link: <a href="https://www.youtube.com/watch?v=3eGP6im8AZA" target="_blank">Black Phone</a></span>
+            <span>Link: <a href="https://www.youtube.com/watch?v=NcCYq3bvlJM" target="_blank">Devra</a></span>
+            <span>Link: <a href="https://www.youtube.com/watch?v=BKOVzHcjEIo" target="_blank">Dhurandhar</a></span>
+        </div>
+    </section>
+    <br>
+    <hr>
+    <hr>
+    <br>
+    <section class="Form sction-3" id="Feedback-Form">
+        <h4>Review Form</h4>
+        <button onclick="closeFeedbackForm()">Close Form</button>
+        <form>
+            <label>Name: </label>
+            <input type="text" placeholder="Enter Name">
+            <br>
+            <label>Age: </label>
+            <input type="number" placeholder="Enter Age">
+            <br>
+            <label>DOB</label>: </label>
+            <input type="date" placeholder="Enter DOB">
+            <br>
+            <label>Email: </label>
+            <input type="email" placeholder="Enter Email">
+            <br>
+            <label>Time: </label>
+            <input type="time" placeholder="Enter Time">
+            <br>
+            <label>Movie Rating: </label>
+            <input type="number" placeholder="Enter Movie Rating" min="0" max="10">
+            <br>
+            <label>Feedback: </label>
+            <textarea placeholder="Enter Feedback"></textarea>
+            <br>
+            <button> Submit </button>
+        </form>
+    </section>
+    <br>
+    <button onclick="showFeedbackForm()">Show Feedback Form</button>
+    <br>
+    <footer>
+        <p>&copy; 2024 | All Rights Reserved</p>
+    </footer>
+    <script src="crypt.js">
+
+    </script>
+</body>
+
+</html>
